@@ -10,6 +10,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="deadline.css">
+  <style>
+    .nomination-feature{background:#f7f7f5;color:#111;padding:clamp(64px,9vw,120px) clamp(24px,6vw,100px);position:relative;overflow:hidden}
+    .nomination-feature-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);align-items:center;gap:clamp(30px,6vw,90px)}
+    .nomination-feature .nomination-kicker{color:#e62b1e;font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin:0 0 22px}
+    .nomination-feature h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(38px,5.2vw,76px);line-height:1.04;letter-spacing:-.055em;color:#111;margin:0 0 24px;max-width:850px}
+    .nomination-feature h2 em{font-style:normal;color:#e62b1e}
+    .nomination-feature p.nomination-copy{font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:#444;max-width:650px;margin:0 0 32px}
+    .nomination-feature .nomination-btn{display:inline-flex;align-items:center;gap:18px;background:#e62b1e;color:white;border-radius:3px;padding:17px 24px;text-decoration:none;font-weight:750;font-size:15px;transition:background .2s,transform .2s}
+    .nomination-feature .nomination-btn:hover{background:#bd2118;transform:translateY(-2px)}
+    .nomination-art{display:flex;justify-content:center;align-items:center;min-height:260px}
+    .nomination-art span{font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:clamp(180px,26vw,360px);line-height:.8;letter-spacing:-.12em;color:#e62b1e;transform:rotate(-9deg);user-select:none}
+    @media(max-width:760px){.nomination-feature-inner{grid-template-columns:1fr}.nomination-art{display:none}.nomination-feature{padding:64px 24px}}
+  </style>
 </head>
 <body>
   <header class="nav">
@@ -43,6 +56,17 @@
         </div>
       </div>
       <div class="hero-mark" style="position:absolute;right:4vw;bottom:4%;width:min(43vw,520px);height:min(43vw,473px);font-size:0;line-height:0;font-weight:normal;opacity:1;z-index:1;background:url('assets/tedx-x-hero.svg') center center / contain no-repeat;"><span style="position:absolute;left:-9999px;">Illustrated X filled with ideas</span></div>
+    </section>
+    <section id="nominate-speaker" class="nomination-feature" aria-labelledby="nomination-feature-title">
+      <div class="nomination-feature-inner">
+        <div>
+          <p class="nomination-kicker">Share the spotlight / Speaker nominations</p>
+          <h2 id="nomination-feature-title">Not ready to take the stage? <em>Nominate someone who is.</em></h2>
+          <p class="nomination-copy">You don't have to be the one holding the microphone to help spread an idea worth sharing. Know someone with a unique perspective, an inspiring story, or a powerful idea? Give them the opportunity to share it on the TEDxManhattan University stage.</p>
+          <a class="nomination-btn" href="https://forms.gle/MR164oG3uE8RLvadA" target="_blank" rel="noopener noreferrer">Nominate a Speaker <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="nomination-art" aria-hidden="true"><span>X</span></div>
+      </div>
     </section>
     <section id="about" class="section split"><div><p class="eyebrow">01 / About</p><h2>A stage for <em>big ideas.</em></h2></div><div class="section-copy"><p>TEDxManhattan University is a student-driven event bringing together curious minds, bold perspectives, and stories that can spark meaningful conversations.</p><p>From our campus to the wider community, we're creating a space where people can question assumptions, share experiences, and leave inspired to think differently.</p></div></section>
     <section id="speakers" class="section dark"><div class="section-heading"><div><p class="eyebrow">02 / Speakers</p><h2>Meet the <em>voices.</em></h2></div><p><a class="speaker-apply-link" style="color:#e62b1e;font-size:22px;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px" href="https://forms.gle/fSc8qCUAz4fTYbbi7" target="_blank" rel="noopener noreferrer">Apply to speak or perform here</a></p><p style="margin:-25px 0 35px"><a href="nominate.html" style="color:#fff;font-size:16px;font-weight:700;text-decoration:underline;text-decoration-color:#e62b1e;text-underline-offset:5px">Know someone with an idea worth spreading? Nominate a speaker →</a></p><div class="cards"><article class="speaker-card"><div class="speaker-number">01</div><div><h3>This can be you</h3><p>Coming Soon</p></div></article><article class="speaker-card"><div class="speaker-number">02</div><div><h3>This can be you</h3><p>Coming Soon</p></div></article><article class="speaker-card"><div class="speaker-number">03</div><div><h3>This can be you</h3><p>Coming Soon</p></div></article></div></section>
