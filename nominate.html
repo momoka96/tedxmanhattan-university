@@ -82,25 +82,12 @@
         <p class="side-copy">Know someone with an original perspective, unexpected insight, or powerful story? We'd love to hear about them. You can nominate yourself, a student, or someone beyond our campus.</p>
         <div class="nom-deadline"><span class="eyebrow" style="color:#e62b1e">Nomination deadline</span><strong>November 30, 2026</strong></div>
       </div>
-      <form class="nom-form" id="speaker-nomination">
-        <h3>Speaker nomination</h3>
-        <p>Tell us who you have in mind and why their idea belongs on the TEDxManhattan University stage. Fields marked * are required.</p>
-        <div class="nom-row">
-          <div class="nom-field"><label for="your-name">Your name *</label><input id="your-name" name="yourName" autocomplete="name" required maxlength="120"></div>
-          <div class="nom-field"><label for="your-email">Your email *</label><input id="your-email" name="yourEmail" type="email" autocomplete="email" required maxlength="200"></div>
-        </div>
-        <div class="nom-field"><label for="nominee-name">Nominee's name *</label><input id="nominee-name" name="nomineeName" required maxlength="160"></div>
-        <div class="nom-row">
-          <div class="nom-field"><label for="nominee-email">Nominee's email (if known)</label><input id="nominee-email" type="email" name="nomineeEmail" maxlength="200"></div>
-          <div class="nom-field"><label for="relationship">How do you know them? *</label><select id="relationship" name="relationship" required><option value="">Select an option</option><option>I am nominating myself</option><option>Student or classmate</option><option>Colleague or professional contact</option><option>Friend or family</option><option>I know of their work, but not personally</option><option>Other</option></select></div>
-        </div>
-        <div class="nom-field"><label for="nominee-link">Website, profile, or relevant work (optional)</label><input id="nominee-link" name="nomineeLink" type="url" placeholder="https://"></div>
-        <div class="nom-field"><label for="idea">What is their idea worth spreading? *</label><textarea id="idea" name="idea" required maxlength="3000" placeholder="Describe the main idea they could share..."></textarea></div>
-        <div class="nom-field"><label for="why">Why would they be a great fit for TEDxManhattan University? *</label><textarea id="why" name="why" required maxlength="3000" placeholder="What makes their perspective valuable or distinctive?"></textarea></div>
-        <div class="nom-field"><label for="how-heard">How did you hear about this person? (optional)</label><textarea id="how-heard" name="howHeard" rows="2" placeholder="Especially helpful if you don't know them personally."></textarea></div>
-        <button type="submit" class="nom-submit">Prepare Nomination Email ↗</button>
-        <p class="nom-note">This opens your email app with the nomination details filled in. Review and send the email to complete your nomination. The website does not store your answers.</p>
-      </form>
+      <div class="nom-form">
+        <h3>Nominate a speaker</h3>
+        <p>Have someone in mind with an idea worth spreading? Complete our official speaker nomination form. Nominations are accepted through November 30, 2026.</p>
+        <a class="nom-submit" style="display:block;text-decoration:none" href="https://forms.gle/MR164oG3uE8RLvadA" target="_blank" rel="noopener noreferrer">Open Speaker Nomination Form ↗</a>
+        <p class="nom-note">The form opens in a new tab. Your nomination is submitted directly through Google Forms.</p>
+      </div>
     </section>
     <section class="nom-faq" id="faq">
       <div class="nom-faq-header">
@@ -129,33 +116,6 @@
     <small>© 2026 TEDxManhattan University. This independent TEDx event is organized under license from TED.</small>
   </footer>
   <script src="script.js"></script>
-  <script>
-    document.getElementById('speaker-nomination').addEventListener('submit', function(event) {
-      event.preventDefault();
-      if (!this.reportValidity()) return;
-      const v = id => document.getElementById(id).value.trim();
-      const lines = [
-        'TEDxManhattan University — Speaker Nomination',
-        '',
-        'Nominator: ' + v('your-name'),
-        'Nominator email: ' + v('your-email'),
-        'Nominee: ' + v('nominee-name'),
-        'Nominee email: ' + (v('nominee-email') || 'Not provided'),
-        'Relationship: ' + v('relationship'),
-        'Profile / work: ' + (v('nominee-link') || 'Not provided'),
-        '',
-        'IDEA WORTH SPREADING',
-        v('idea'),
-        '',
-        'WHY THIS SPEAKER?',
-        v('why'),
-        '',
-        'HOW DID YOU HEAR ABOUT THEM?',
-        v('how-heard') || 'Not provided'
-      ];
-      const subject = 'TEDxManhattan University Speaker Nomination: ' + v('nominee-name');
-      window.location.href = 'mailto:mabdulkarim01@manhattan.edu?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-    });
-  </script>
+
 </body>
 </html>
