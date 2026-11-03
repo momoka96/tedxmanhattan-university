@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nominate a Speaker | TEDxManhattan University</title>
+  <meta name="description" content="Nominate a speaker for TEDxManhattan University. Help us discover bright minds and original ideas worth spreading.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .nom-hero{position:relative;overflow:hidden;background:#e62b1e;color:#fff;padding:105px 8vw 100px}
+    .nom-hero:after{content:"X";position:absolute;right:-3vw;bottom:-12vw;font:800 47vw/1 Inter,sans-serif;color:rgba(255,255,255,.09);pointer-events:none}
+    .nom-hero-inner{position:relative;z-index:1;max-width:810px}
+    .nom-hero h1{font:700 clamp(60px,9vw,120px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;margin:0 0 30px}
+    .nom-hero h1 em{font-style:normal;color:#ffb9b4}
+    .nom-hero p:not(.eyebrow){font-size:clamp(17px,2vw,21px);line-height:1.65;max-width:660px}
+    .nom-hero .button{margin-top:24px}
+    .nom-form-section{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.4fr);gap:8vw;align-items:start;background:#f5f4f0}
+    .nom-form-section h2,.nom-faq h2{font:700 clamp(42px,5.5vw,70px)/1 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:0 0 25px}
+    .nom-form-section .side-copy{color:#666;line-height:1.75;font-size:16px;max-width:380px}
+    .nom-deadline{border-top:1px solid #ccc;padding-top:25px;margin-top:45px}
+    .nom-deadline strong{display:block;font:700 29px "Space Grotesk",sans-serif;margin-top:7px}
+    .nom-form{padding:42px;background:white;border:1px solid #dedbd5}
+    .nom-form h3{font:700 26px "Space Grotesk",sans-serif;margin:0 0 8px}
+    .nom-form>p{color:#686868;font-size:14px;line-height:1.7;margin:0 0 28px}
+    .nom-field{margin-bottom:22px}
+    .nom-field label{display:block;font-size:13px;font-weight:700;margin-bottom:9px}
+    .nom-field input,.nom-field select,.nom-field textarea{width:100%;border:1px solid #c8c5c0;background:#fff;font:inherit;color:#111;padding:14px;border-radius:0;outline-offset:3px}
+    .nom-field textarea{resize:vertical;min-height:112px}
+    .nom-field small{display:block;color:#777;margin-top:7px}
+    .nom-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .nom-submit{border:0;background:#e62b1e;color:#fff;cursor:pointer;padding:16px 24px;font:700 14px Inter,sans-serif;width:100%;text-align:center}
+    .nom-submit:hover{background:#c52217}
+    .nom-form .nom-note{font-size:12px;color:#686868;margin:14px 0 0}
+    .nom-faq{padding:100px 8vw 120px;background:#111;color:#fff}
+    .nom-faq-header{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end;margin-bottom:55px}
+    .nom-faq-header p:last-child{color:#aaa;line-height:1.7;max-width:480px}
+    .nom-faq-list{border-top:1px solid #555}
+    .nom-faq details{border-bottom:1px solid #555}
+    .nom-faq summary{display:flex;justify-content:space-between;gap:20px;align-items:center;list-style:none;cursor:pointer;padding:28px 0;font-size:clamp(17px,2vw,23px);font-weight:700}
+    .nom-faq summary::-webkit-details-marker{display:none}
+    .nom-faq summary:after{content:"+";flex:none;color:#e62b1e;font-size:29px;font-weight:400}
+    .nom-faq details[open] summary:after{content:"−"}
+    .nom-faq details p{max-width:800px;color:#c2c2c2;line-height:1.8;padding:0 0 27px;margin:0;font-size:16px}
+    .nom-faq a{color:#ff8279;text-underline-offset:4px}
+    .nom-end{padding:85px 8vw;background:#e62b1e;color:white;display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .nom-end h2{font:700 clamp(36px,5vw,66px)/1 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:0}
+    .nom-end .button{white-space:nowrap}
+    @media(max-width:850px){.nom-form-section,.nom-faq-header{grid-template-columns:1fr;gap:35px}.nom-form{padding:26px}.nom-end{display:block}.nom-end .button{margin-top:25px}.nom-hero{padding:80px 7vw}.nom-faq{padding:80px 7vw}}
+    @media(max-width:520px){.nom-row{grid-template-columns:1fr;gap:0}.nom-hero h1{letter-spacing:-.055em}.nom-form{padding:22px}.nom-faq summary{padding:23px 0}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html"><span>TEDx</span>Manhattan University</a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="index.html#about">About</a>
+      <a href="https://forms.gle/fSc8qCUAz4fTYbbi7" target="_blank" rel="noopener noreferrer">Apply to Speak</a>
+      <a href="nominate.html" class="active" aria-current="page">Nominate a Speaker</a>
+      <a href="sponsors.html">Sponsors</a>
+      <a href="index.html#team">Team</a>
+      <a href="qa.html">Q&amp;A</a>
+      <a class="nav-cta" href="https://www.instagram.com/tedxmanhattanuni/" target="_blank" rel="noopener noreferrer">Connect</a>
+    </nav>
+  </header>
+  <main>
+    <section class="nom-hero">
+      <div class="nom-hero-inner">
+        <p class="eyebrow">TEDxManhattan University / Speaker nominations</p>
+        <h1>Great ideas<br>start with <em>people.</em></h1>
+        <p>We're always looking for bright minds, engaging storytellers, and new perspectives to make our event better. If you or someone you know has an “Idea Worth Spreading,” please let us know!</p>
+        <a class="button primary" href="#nomination-form">Nominate a Speaker ↗</a>
+      </div>
+    </section>
+    <section class="section nom-form-section" id="nomination-form">
+      <div>
+        <p class="eyebrow" style="color:#e62b1e">01 / Discover a voice</p>
+        <h2>Who should<br>take the <span style="color:#e62b1e">stage?</span></h2>
+        <p class="side-copy">Know someone with an original perspective, unexpected insight, or powerful story? We'd love to hear about them. You can nominate yourself, a student, or someone beyond our campus.</p>
+        <div class="nom-deadline"><span class="eyebrow" style="color:#e62b1e">Nomination deadline</span><strong>November 30, 2026</strong></div>
+      </div>
+      <form class="nom-form" id="speaker-nomination">
+        <h3>Speaker nomination</h3>
+        <p>Tell us who you have in mind and why their idea belongs on the TEDxManhattan University stage. Fields marked * are required.</p>
+        <div class="nom-row">
+          <div class="nom-field"><label for="your-name">Your name *</label><input id="your-name" name="yourName" autocomplete="name" required maxlength="120"></div>
+          <div class="nom-field"><label for="your-email">Your email *</label><input id="your-email" name="yourEmail" type="email" autocomplete="email" required maxlength="200"></div>
+        </div>
+        <div class="nom-field"><label for="nominee-name">Nominee's name *</label><input id="nominee-name" name="nomineeName" required maxlength="160"></div>
+        <div class="nom-row">
+          <div class="nom-field"><label for="nominee-email">Nominee's email (if known)</label><input id="nominee-email" type="email" name="nomineeEmail" maxlength="200"></div>
+          <div class="nom-field"><label for="relationship">How do you know them? *</label><select id="relationship" name="relationship" required><option value="">Select an option</option><option>I am nominating myself</option><option>Student or classmate</option><option>Colleague or professional contact</option><option>Friend or family</option><option>I know of their work, but not personally</option><option>Other</option></select></div>
+        </div>
+        <div class="nom-field"><label for="nominee-link">Website, profile, or relevant work (optional)</label><input id="nominee-link" name="nomineeLink" type="url" placeholder="https://"></div>
+        <div class="nom-field"><label for="idea">What is their idea worth spreading? *</label><textarea id="idea" name="idea" required maxlength="3000" placeholder="Describe the main idea they could share..."></textarea></div>
+        <div class="nom-field"><label for="why">Why would they be a great fit for TEDxManhattan University? *</label><textarea id="why" name="why" required maxlength="3000" placeholder="What makes their perspective valuable or distinctive?"></textarea></div>
+        <div class="nom-field"><label for="how-heard">How did you hear about this person? (optional)</label><textarea id="how-heard" name="howHeard" rows="2" placeholder="Especially helpful if you don't know them personally."></textarea></div>
+        <button type="submit" class="nom-submit">Prepare Nomination Email ↗</button>
+        <p class="nom-note">This opens your email app with the nomination details filled in. Review and send the email to complete your nomination. The website does not store your answers.</p>
+      </form>
+    </section>
+    <section class="nom-faq" id="faq">
+      <div class="nom-faq-header">
+        <div><p class="eyebrow" style="color:#e62b1e">02 / Everything you need to know</p><h2>Frequently<br>asked questions.</h2></div>
+        <p>Whether you're nominating someone you admire or thinking about taking the stage yourself, here's what you need to know.</p>
+      </div>
+      <div class="nom-faq-list">
+        <details><summary>Who can speak at a TEDx event?</summary><p>The TED format encourages honest presenters who inform and inspire, surprise and delight. Anyone with an original “Idea Worth Spreading” can be considered.</p></details>
+        <details><summary>I'm a student. Can I apply?</summary><p>Absolutely! Use our <a href="https://forms.gle/fSc8qCUAz4fTYbbi7" target="_blank" rel="noopener noreferrer">speaker and performer application</a> to apply directly.</p></details>
+        <details><summary>Can I nominate another student?</summary><p>Yes! Students are welcome to be nominated.</p></details>
+        <details><summary>Can I nominate someone I don't personally know?</summary><p>Yes. Tell us how you heard about them and why you think they would be a great fit for our event.</p></details>
+        <details><summary>Can I speak at TEDxManhattan University by becoming a sponsor?</summary><p>No. TEDx Talks are not intended to be an advertising platform. Sponsorship does not guarantee or purchase a speaking opportunity.</p></details>
+        <details><summary>How many nominations can I submit for a speaker?</summary><p>You may submit a nomination, but multiple nominations for the same person will not affect the speaker selection process.</p></details>
+        <details><summary>Is there a deadline for nominating a speaker?</summary><p>Yes. We accept nominations through November 30, 2026.</p></details>
+        <details><summary>How long is a TEDx Talk?</summary><p>TEDx Talks are typically 18 minutes or less. The exact time for each speaker will be determined by the organizing team.</p></details>
+        <details><summary>How much are speakers paid?</summary><p>Speakers are not paid to give a talk. For speakers traveling from out of state, the organizing team plans to cover travel and accommodation expenses; arrangements should be confirmed with the team in advance.</p></details>
+        <details><summary>I have a question you didn't answer. How can I find out more?</summary><p>Reach out to our team at <a href="mailto:mabdulkarim01@manhattan.edu">mabdulkarim01@manhattan.edu</a> or message us on <a href="https://www.instagram.com/tedxmanhattanuni/" target="_blank" rel="noopener noreferrer">Instagram @tedxmanhattanuni</a>.</p></details>
+      </div>
+    </section>
+    <section class="nom-end"><div><p class="eyebrow">Know someone extraordinary?</p><h2>Help their idea<br>find its audience.</h2></div><a class="button light" href="#nomination-form">Make a Nomination ↗</a></section>
+  </main>
+  <footer>
+    <div class="footer-logo"><span>TEDx</span>Manhattan University</div>
+    <p>Ideas worth spreading.</p>
+    <div class="footer-links"><a href="index.html">Home</a><a href="https://www.instagram.com/tedxmanhattanuni/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:mabdulkarim01@manhattan.edu">Contact</a><a href="#top">Back to top ↑</a></div>
+    <small>© 2026 TEDxManhattan University. This independent TEDx event is organized under license from TED.</small>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('speaker-nomination').addEventListener('submit', function(event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      const v = id => document.getElementById(id).value.trim();
+      const lines = [
+        'TEDxManhattan University — Speaker Nomination',
+        '',
+        'Nominator: ' + v('your-name'),
+        'Nominator email: ' + v('your-email'),
+        'Nominee: ' + v('nominee-name'),
+        'Nominee email: ' + (v('nominee-email') || 'Not provided'),
+        'Relationship: ' + v('relationship'),
+        'Profile / work: ' + (v('nominee-link') || 'Not provided'),
+        '',
+        'IDEA WORTH SPREADING',
+        v('idea'),
+        '',
+        'WHY THIS SPEAKER?',
+        v('why'),
+        '',
+        'HOW DID YOU HEAR ABOUT THEM?',
+        v('how-heard') || 'Not provided'
+      ];
+      const subject = 'TEDxManhattan University Speaker Nomination: ' + v('nominee-name');
+      window.location.href = 'mailto:mabdulkarim01@manhattan.edu?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    });
+  </script>
+</body>
+</html>
