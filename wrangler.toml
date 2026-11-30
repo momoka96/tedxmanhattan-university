@@ -1,3 +1,5 @@
-name = "tedxmanhattan-university"
-main = "worker.js"
+name = "tedxmanhattanuninew"
 compatibility_date = "2026-10-15"
+
+[assets]
+directory = "./dist"
